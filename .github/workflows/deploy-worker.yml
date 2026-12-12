@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      # 私有仓库才需要；公开仓库留空即可，下面的步骤会自动跳过
+      # 私有仓库才需要；公开仓库留空即可，下面这步会自动跳过
       GH_TOKEN_VALUE: ${{ secrets.GH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
@@ -29,7 +29,19 @@ jobs:
       - name: Smoke test
         run: node worker/test/smoke.mjs
 
+      # 没配 CF_API_TOKEN / CF_ACCOUNT_ID 时直接跳过部署，不留红灯
+      - name: Check Cloudflare secrets
+        id: gate
+        run: |
+          if [ -n "${{ secrets.CF_API_TOKEN }}" ] && [ -n "${{ secrets.CF_ACCOUNT_ID }}" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::未配置 CF_API_TOKEN / CF_ACCOUNT_ID，跳过部署（详见 DEPLOY.md 方式 C）"
+          fi
+
       - name: Deploy
+        if: steps.gate.outputs.ready == 'true'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CF_API_TOKEN }}
@@ -38,7 +50,7 @@ jobs:
           command: deploy
 
       - name: Put GH_TOKEN secret（可选，仅私有仓库）
-        if: ${{ env.GH_TOKEN_VALUE != '' }}
+        if: steps.gate.outputs.ready == 'true' && env.GH_TOKEN_VALUE != ''
         env:
           GH_TOKEN: ${{ env.GH_TOKEN_VALUE }}
         run: echo "$GH_TOKEN" | npx wrangler secret put GH_TOKEN --cwd worker
