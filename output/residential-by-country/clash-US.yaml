@@ -13,17 +13,34 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
+- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
+  type: vmess
+  server: 154.9.249.77
+  port: 20244
+  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /b085d8e6
+    headers:
+      Host: 154.9.249.77
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

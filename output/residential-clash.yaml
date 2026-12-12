@@ -4,7 +4,16 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+- name: 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
   type: vless
   server: 2.27.243.120
   port: 443
@@ -13,17 +22,68 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
+- name: 🇹🇭 TH 03 (家宽) - xiaohe
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /pro
+    headers:
+      Host: d3ovxdam53bl8f.cloudfront.net
+- name: 🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe
+  type: vmess
+  server: 83.147.19.242
+  port: 8448
+  uuid: ec23abba-e6ae-395a-8986-2bd39a377a78
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /xray/vmess
+    headers:
+      Host: google.com
+- name: 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
+  type: vmess
+  server: 154.9.249.77
+  port: 20244
+  uuid: b085d8e6-42c1-4d24-9d88-f55ec5b68842
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /b085d8e6
+    headers:
+      Host: 154.9.249.77
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
+  - 🇹🇭 TH 03 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
+  - 🇹🇭 TH 03 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
