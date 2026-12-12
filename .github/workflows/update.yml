@@ -37,7 +37,18 @@ jobs:
           git add -A output/ README.md
           if git diff --staged --quiet; then
             echo "没有节点变动与内容更新。"
-          else
-            git commit -m "Auto Update: $(date -u '+%Y-%m-%d %H:%M:%S') UTC"
-            git push
+            exit 0
           fi
+          git commit -m "Auto Update: $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S') CST"
+          # 别人刚好在这几分钟推了代码（改 workflow 等）时会 non-fast-forward，
+          # 所以先 rebase 再推，最多重试 3 次
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push; then
+              echo "pushed on attempt $i"
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::推送失败，请检查仓库权限或分支保护"
+          exit 1
