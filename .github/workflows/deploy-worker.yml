@@ -1,0 +1,45 @@
+name: Deploy Worker
+
+# 只改 worker/ 下的东西才部署，避免每 6 小时数据更新也触发一次
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'worker/**'
+      - '.github/workflows/deploy-worker.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      # 私有仓库才需要；公开仓库留空即可，下面的步骤会自动跳过
+      GH_TOKEN_VALUE: ${{ secrets.GH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Smoke test
+        run: node worker/test/smoke.mjs
+
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CF_API_TOKEN }}
+          accountId: ${{ secrets.CF_ACCOUNT_ID }}
+          workingDirectory: worker
+          command: deploy
+
+      - name: Put GH_TOKEN secret（可选，仅私有仓库）
+        if: ${{ env.GH_TOKEN_VALUE != '' }}
+        env:
+          GH_TOKEN: ${{ env.GH_TOKEN_VALUE }}
+        run: echo "$GH_TOKEN" | npx wrangler secret put GH_TOKEN --cwd worker
+        continue-on-error: true

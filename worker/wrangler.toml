@@ -1,0 +1,10 @@
+name = "freeip-gateway"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+# 公开仓库不需要配 GH_TOKEN；私有仓库用 `wrangler secret put GH_TOKEN` 写入
+[vars]
+OWNER = "such757"
+REPO = "freeip"
+BRANCH = "main"
