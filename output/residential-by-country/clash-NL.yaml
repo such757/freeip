@@ -6,25 +6,32 @@ log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
   type: vless
-  server: ridge79.nookandladle.xyz
+  server: 162.159.153.4
   port: 443
-  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ridge79.nookandladle.xyz
+  servername: rayan-007.maxima.dpdns.org
   network: ws
   ws-opts:
-    path: /api/ridge/r79-nl
+    path: /
     headers:
-      Host: ridge79.nookandladle.xyz
+      Host: rayan-007.maxima.dpdns.org
 - name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
-  type: ss
-  server: 213.176.16.147
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+  type: vless
+  server: frame47.northcreek.top
+  port: 443
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: frame47.northcreek.top
+  network: ws
+  ws-opts:
+    path: /api/frame/f47-nl
+    headers:
+      Host: frame47.northcreek.top
 proxy-groups:
 - name: PROXIES
   type: select

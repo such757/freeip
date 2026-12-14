@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - xiaohe
   type: vless
-  server: 13.227.65.121
+  server: aisplay.ais.co.th
   port: 80
   uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   udp: true
@@ -32,7 +32,7 @@ proxies:
       Host: d18hybc8il36ui.cloudfront.net
 - name: 🇹🇭 TH 03 - xiaohe
   type: vless
-  server: aisplay.ais.co.th
+  server: 13.227.65.121
   port: 80
   uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   udp: true
@@ -44,6 +44,32 @@ proxies:
     headers:
       Host: d18hybc8il36ui.cloudfront.net
 - name: 🇹🇭 TH 04 - xiaohe
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 TH 05 - xiaohe
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
+- name: 🇹🇭 TH 06 - xiaohe
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -65,6 +91,8 @@ proxy-groups:
   - 🇹🇭 TH 02 - xiaohe
   - 🇹🇭 TH 03 - xiaohe
   - 🇹🇭 TH 04 - xiaohe
+  - 🇹🇭 TH 05 - xiaohe
+  - 🇹🇭 TH 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -74,5 +102,7 @@ proxy-groups:
   - 🇹🇭 TH 02 - xiaohe
   - 🇹🇭 TH 03 - xiaohe
   - 🇹🇭 TH 04 - xiaohe
+  - 🇹🇭 TH 05 - xiaohe
+  - 🇹🇭 TH 06 - xiaohe
 rules:
 - MATCH,PROXIES

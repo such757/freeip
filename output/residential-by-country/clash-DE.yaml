@@ -13,17 +13,33 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: kuruish.org
+- name: 🇩🇪 德国 (Germany) 02 (家宽) - xiaohe
+  type: vless
+  server: 154.197.64.252
+  port: 443
+  uuid: 0d46fdf1-0dc5-4a71-8dfc-8f68ff6aab66
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: worker3.reviso4655.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.reviso4655.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 02 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇩🇪 德国 (Germany) 01 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 02 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
