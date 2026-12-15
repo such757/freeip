@@ -4,25 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+- name: 🇹🇭 TH 01 (家宽) - xiaohe
   type: vless
-  server: 154.36.144.92
-  port: 29935
-  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   udp: true
   tls: false
   skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+  - 🇹🇭 TH 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaohe
+  - 🇹🇭 TH 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES

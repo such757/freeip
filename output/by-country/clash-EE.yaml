@@ -15,7 +15,7 @@ proxies:
   reality-opts:
     public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
   servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

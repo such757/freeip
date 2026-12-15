@@ -21,18 +21,16 @@ proxies:
       Host: 154.9.249.77
 - name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
   type: vless
-  server: cdn.664667.xyz
+  server: 216.86.70.155
   port: 443
-  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  uuid: 12ab0c2c-40f1-4079-9cff-f104ba157a4a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: baoke.664667.xyz
-  network: ws
-  ws-opts:
-    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
-    headers:
-      Host: baoke.664667.xyz
+  reality-opts:
+    public-key: mYVPaj6dXZbzPP9ZTPWAZxHdePQ2CpGMQyRcrmg8kxQ
+  servername: coveo.com
+  client-fingerprint: random
 - name: 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
   type: vless
   server: 2.27.243.120

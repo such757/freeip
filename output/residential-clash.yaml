@@ -21,54 +21,51 @@ proxies:
       Host: 154.9.249.77
 - name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
   type: vless
-  server: 162.159.153.4
+  server: ridge79.nookandladle.xyz
   port: 443
-  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: rayan-007.maxima.dpdns.org
+  servername: ridge79.nookandladle.xyz
   network: ws
   ws-opts:
-    path: /
+    path: /api/ridge/r79-nl
     headers:
-      Host: rayan-007.maxima.dpdns.org
-- name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
+      Host: ridge79.nookandladle.xyz
+- name: 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
   type: vless
-  server: frame47.northcreek.top
+  server: 216.86.70.155
   port: 443
-  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  uuid: 12ab0c2c-40f1-4079-9cff-f104ba157a4a
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: frame47.northcreek.top
-  network: ws
-  ws-opts:
-    path: /api/frame/f47-nl
-    headers:
-      Host: frame47.northcreek.top
-- name: 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
+  reality-opts:
+    public-key: mYVPaj6dXZbzPP9ZTPWAZxHdePQ2CpGMQyRcrmg8kxQ
+  servername: coveo.com
+  client-fingerprint: random
+- name: 🇳🇱 荷兰 (Netherlands) 04 (家宽) - xiaohe
   type: vless
-  server: cdn.664667.xyz
+  server: 5d0319t.nl7.h1clayd.click
   port: 443
-  uuid: fa9e2f53-e59c-44c6-8799-c33bb59aa42f
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: baoke.664667.xyz
-  network: ws
-  ws-opts:
-    path: /u/special/video/HUNNHEIDFwkPFkZNEw8YFhZFSEpZWFRIQQkRFBJbG01DRFMVFRZWF1ZEDxFbFVsbTw9cWxBCQ1laXBsXQUVDDFUMAFZYAApQU09WFVcIUkQDC1BNQQEWRAxEWRoNCAAcWk4=
-    headers:
-      Host: baoke.664667.xyz
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
   type: vless
-  server: 154.36.144.92
-  port: 29935
-  uuid: 6f68a935-9741-4c8a-a776-7552b5c44382
+  server: 2.27.243.120
+  port: 443
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
+  servername: germanyhetz.onlineblog.ir
 - name: 🇩🇪 德国 (Germany) 06 (家宽) - xiaohe
   type: vless
   server: 216.106.187.170
@@ -78,77 +75,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: kuruish.org
-- name: 🇯🇵 日本 (Japan) 07 (家宽) - xiaohe
-  type: vless
-  server: 89.22.224.146
-  port: 43788
-  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+- name: 🇳🇱 荷兰 (Netherlands) 07 (家宽) - xiaohe
+  type: ss
+  server: 213.176.16.147
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
-- name: 🇬🇧 英国 (United Kingdom) 08 (家宽) - xiaohe
-  type: vmess
-  server: 83.147.19.242
-  port: 8448
-  uuid: ec23abba-e6ae-395a-8986-2bd39a377a78
-  alterId: 0
-  cipher: auto
+- name: 🇳🇱 荷兰 (Netherlands) 08 (家宽) - xiaohe
+  type: ss
+  server: 82.38.31.79
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇹🇭 TH 09 (家宽) - xiaohe
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /xray/vmess
+    path: /yay
     headers:
-      Host: google.com
-- name: 🇰🇷 韩国 (South Korea) 09 (家宽) - xiaohe
+      Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇰🇷 韩国 (South Korea) 10 (家宽) - xiaohe
   type: ss
   server: 203.236.144.48
   port: 8388
   cipher: aes-256-gcm
   password: NekoClaudeKorean2026!
   udp: true
-- name: 🇩🇪 德国 (Germany) 10 (家宽) - xiaohe
-  type: vless
-  server: 154.197.64.252
-  port: 443
-  uuid: 0d46fdf1-0dc5-4a71-8dfc-8f68ff6aab66
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: worker3.reviso4655.workers.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: worker3.reviso4655.workers.dev
-- name: 🇺🇸 美国 (United States) 11 (家宽) - xiaohe
-  type: vless
-  server: 2.27.243.120
-  port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
-- name: 🇱🇹 LT 12 (家宽) - xiaohe
-  type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -156,16 +116,14 @@ proxy-groups:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 04 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 06 (家宽) - xiaohe
-  - 🇯🇵 日本 (Japan) 07 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 08 (家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 09 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 10 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 11 (家宽) - xiaohe
-  - 🇱🇹 LT 12 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 07 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 08 (家宽) - xiaohe
+  - 🇹🇭 TH 09 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 10 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -173,15 +131,13 @@ proxy-groups:
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
-  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 04 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
   - 🇩🇪 德国 (Germany) 06 (家宽) - xiaohe
-  - 🇯🇵 日本 (Japan) 07 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 08 (家宽) - xiaohe
-  - 🇰🇷 韩国 (South Korea) 09 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 10 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 11 (家宽) - xiaohe
-  - 🇱🇹 LT 12 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 07 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 08 (家宽) - xiaohe
+  - 🇹🇭 TH 09 (家宽) - xiaohe
+  - 🇰🇷 韩国 (South Korea) 10 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
