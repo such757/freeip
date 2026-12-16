@@ -5,51 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
-  type: vless
-  server: 5d0319t.nl7.h1clayd.click
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
   type: ss
   server: 213.176.16.147
   port: 1080
   cipher: chacha20-ietf-poly1305
   password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
   udp: true
-- name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
-  type: vless
-  server: 85.10.144.28
-  port: 443
-  uuid: ca6a0d30-d355-4c4b-9718-0007eb5f69ab
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: CddXI65B988urC0KJuHpUA6xbdEW6IqIpNqp1Y0aRRU
-  servername: cdn7.foldrift.net
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
