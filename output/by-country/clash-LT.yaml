@@ -4,9 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇪 IE 01 - xiaohe
+- name: 🇱🇹 LT 01 - xiaohe
   type: vmess
-  server: 149.34.243.244
+  server: 87.86.208.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇹 LT 02 - xiaohe
+  type: vmess
+  server: 87.86.208.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇹 LT 03 - xiaohe
+  type: vmess
+  server: 87.86.208.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,31 +36,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 149.34.243.244
-- name: 🇮🇪 IE 02 - xiaohe
-  type: vmess
-  server: 149.34.243.244
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 149.34.243.244
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇪 IE 01 - xiaohe
-  - 🇮🇪 IE 02 - xiaohe
+  - 🇱🇹 LT 01 - xiaohe
+  - 🇱🇹 LT 02 - xiaohe
+  - 🇱🇹 LT 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪 IE 01 - xiaohe
-  - 🇮🇪 IE 02 - xiaohe
+  - 🇱🇹 LT 01 - xiaohe
+  - 🇱🇹 LT 02 - xiaohe
+  - 🇱🇹 LT 03 - xiaohe
 rules:
 - MATCH,PROXIES
