@@ -13,6 +13,17 @@ proxies:
   udp: true
 - name: 🇬🇧 英国 (United Kingdom) 02 (家宽) - xiaohe
   type: vmess
+  server: 87.82.61.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇬🇧 英国 (United Kingdom) 03 (家宽) - xiaohe
+  type: vmess
   server: 87.82.61.69
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -21,11 +32,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.61.69
-- name: 🇬🇧 英国 (United Kingdom) 03 (家宽) - xiaohe
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe
   type: vmess
-  server: 87.82.61.24
-  port: 11371
+  server: 87.82.61.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.17
+- name: 🇬🇧 英国 (United Kingdom) 05 (家宽) - xiaohe
+  type: vmess
+  server: 87.82.61.125
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -41,6 +63,8 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 02 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 03 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 05 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +73,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 02 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 03 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 04 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 05 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
