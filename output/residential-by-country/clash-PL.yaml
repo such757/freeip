@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇵🇱 PL 01 (家宽) - xiaohe
   type: vless
-  server: 78.232.6.168
+  server: 212.189.119.153
   port: 443
   uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
