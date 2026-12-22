@@ -5,6 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
+  type: ss
+  server: 82.38.31.79
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
+  type: vless
+  server: 104.16.250.250
+  port: 8443
+  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: worker3.hemip3575.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.hemip3575.workers.dev
+- name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
   type: vless
   server: 5d0319t.nl7.h1clayd.click
   port: 443
@@ -16,13 +37,20 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
-  type: ss
-  server: 82.38.31.79
-  port: 8080
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 04 (家宽) - xiaohe
+  type: vless
+  server: 172.67.130.187
+  port: 2053
+  uuid: 2b8738de-1af5-4267-b101-c05707769ed4
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: FaNs.livErpoOl.qZZ.io
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiZXlpMnFWRURmWkp5ZCIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0
+    headers:
+      Host: fans.liverpool.qzz.io
 proxy-groups:
 - name: PROXIES
   type: select
@@ -30,6 +58,8 @@ proxy-groups:
   - AUTO
   - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -37,5 +67,7 @@ proxy-groups:
   proxies:
   - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
