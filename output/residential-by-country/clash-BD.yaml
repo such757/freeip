@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 155.117.215.17
 - name: 🇧🇩 BD 02 (家宽) - xiaohe
   type: vmess
   server: 155.117.215.8

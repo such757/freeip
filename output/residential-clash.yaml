@@ -5,13 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
+  type: vmess
+  server: 140.150.199.50
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
   type: ss
-  server: 38.121.43.112
+  server: 38.83.114.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇩 BD 02 (家宽) - xiaohe
+- name: 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
+  type: ss
+  server: 216.106.178.221
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇩 BD 04 (家宽) - xiaohe
   type: vmess
   server: 155.117.215.17
   port: 1270
@@ -21,59 +39,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
-  type: vless
-  server: 2.27.243.120
-  port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
-- name: 🇫🇷 法国 (France) 04 (家宽) - xiaohe
-  type: ss
-  server: 167.17.64.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: 155.117.215.17
 - name: 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
   type: ss
-  server: 38.64.138.108
+  server: 216.106.182.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国 (United States) 06 (家宽) - xiaohe
-  type: ss
-  server: 216.106.178.233
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 07 (家宽) - xiaohe
-  type: ss
-  server: 87.82.61.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 08 (家宽) - xiaohe
-  type: ss
-  server: 216.106.177.118
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 09 (家宽) - xiaohe
-  type: ss
-  server: 216.106.178.230
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 10 (家宽) - xiaohe
+- name: 🇧🇩 BD 06 (家宽) - xiaohe
   type: vmess
   server: 155.117.215.8
   port: 1270
@@ -84,28 +58,356 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇺🇸 美国 (United States) 07 (家宽) - xiaohe
+  type: ss
+  server: 66.163.123.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 08 (家宽) - xiaohe
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 美国 (United States) 09 (家宽) - xiaohe
+  type: ss
+  server: 38.110.1.250
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 10 (家宽) - xiaohe
+  type: ss
+  server: 140.150.199.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇺🇸 美国 (United States) 11 (家宽) - xiaohe
   type: ss
-  server: 38.99.82.160
+  server: 216.106.183.96
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇺🇸 美国 (United States) 12 (家宽) - xiaohe
   type: ss
-  server: 109.104.152.88
+  server: 139.64.165.116
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国 (United States) 13 (家宽) - xiaohe
+- name: 🇬🇧 英国 (United Kingdom) 13 (家宽) - xiaohe
+  type: ss
+  server: 87.82.61.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 14 (家宽) - xiaohe
+  type: ss
+  server: 216.106.178.233
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 15 (家宽) - xiaohe
+  type: ss
+  server: 216.106.182.85
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 16 (家宽) - xiaohe
+  type: ss
+  server: 109.104.152.86
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 17 (家宽) - xiaohe
+  type: ss
+  server: 38.114.121.152
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 18 (家宽) - xiaohe
+  type: vmess
+  server: 38.64.138.108
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 美国 (United States) 19 (家宽) - xiaohe
+  type: ss
+  server: 38.121.43.82
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 20 (家宽) - xiaohe
+  type: vless
+  server: 2.27.243.120
+  port: 443
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: germanyhetz.onlineblog.ir
+- name: 🇺🇸 美国 (United States) 21 (家宽) - xiaohe
+  type: ss
+  server: 38.68.134.94
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 22 (家宽) - xiaohe
+  type: ss
+  server: 87.82.61.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 23 (家宽) - xiaohe
+  type: ss
+  server: 109.104.152.98
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 24 (家宽) - xiaohe
+  type: ss
+  server: 87.82.61.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 25 (家宽) - xiaohe
+  type: ss
+  server: 167.17.64.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 26 (家宽) - xiaohe
+  type: ss
+  server: 87.82.61.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 27 (家宽) - xiaohe
+  type: ss
+  server: 216.106.182.139
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 28 (家宽) - xiaohe
+  type: vmess
+  server: 87.82.61.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇺🇸 美国 (United States) 29 (家宽) - xiaohe
+  type: ss
+  server: 38.99.82.25
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 30 (家宽) - xiaohe
+  type: ss
+  server: 109.104.152.52
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 31 (家宽) - xiaohe
+  type: ss
+  server: 216.106.182.111
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 32 (家宽) - xiaohe
+  type: vmess
+  server: 167.17.64.193
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇺🇸 美国 (United States) 33 (家宽) - xiaohe
+  type: ss
+  server: 38.143.66.204
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 34 (家宽) - xiaohe
+  type: vmess
+  server: 87.82.61.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇺🇸 美国 (United States) 35 (家宽) - xiaohe
+  type: vmess
+  server: 139.64.165.128
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇺🇸 美国 (United States) 36 (家宽) - xiaohe
+  type: ss
+  server: 23.175.145.150
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 37 (家宽) - xiaohe
+  type: ss
+  server: 66.163.125.167
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 38 (家宽) - xiaohe
+  type: ss
+  server: 139.64.165.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 39 (家宽) - xiaohe
+  type: ss
+  server: 38.114.121.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇻🇳 VN 40 (家宽) - xiaohe
+  type: ss
+  server: 123.31.38.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 41 (家宽) - xiaohe
   type: ss
   server: 216.106.178.224
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇹🇭 TH 14 (家宽) - xiaohe
+- name: 🇩🇪 德国 (Germany) 42 (家宽) - xiaohe
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: kuruish.org
+- name: 🇺🇸 美国 (United States) 43 (家宽) - xiaohe
+  type: ss
+  server: 140.150.199.42
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 44 (家宽) - xiaohe
+  type: ss
+  server: 38.64.138.103
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 英国 (United Kingdom) 45 (家宽) - xiaohe
+  type: ss
+  server: 87.82.61.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 荷兰 (Netherlands) 46 (家宽) - xiaohe
+  type: vless
+  server: 79.182.70.232
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 (United Kingdom) 47 (家宽) - xiaohe
+  type: vmess
+  server: 87.82.61.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇬🇧 英国 (United Kingdom) 48 (家宽) - xiaohe
+  type: vmess
+  server: 87.82.61.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇺🇸 美国 (United States) 49 (家宽) - xiaohe
+  type: ss
+  server: 216.106.177.118
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 50 (家宽) - xiaohe
+  type: ss
+  server: 216.106.182.141
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇹🇭 TH 51 (家宽) - xiaohe
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -118,206 +420,39 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 15 (家宽) - xiaohe
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇺🇸 美国 (United States) 16 (家宽) - xiaohe
-  type: ss
-  server: 66.163.123.20
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 17 (家宽) - xiaohe
-  type: vmess
-  server: 87.82.61.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.61.87
-- name: 🇺🇸 美国 (United States) 18 (家宽) - xiaohe
-  type: ss
-  server: 216.106.178.238
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 19 (家宽) - xiaohe
-  type: ss
-  server: 38.68.134.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇻🇳 VN 20 (家宽) - xiaohe
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 21 (家宽) - xiaohe
-  type: ss
-  server: 216.106.182.139
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 22 (家宽) - xiaohe
-  type: ss
-  server: 216.152.149.172
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 23 (家宽) - xiaohe
-  type: ss
-  server: 139.64.165.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 24 (家宽) - xiaohe
-  type: ss
-  server: 87.82.61.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 25 (家宽) - xiaohe
-  type: ss
-  server: 66.163.125.167
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 26 (家宽) - xiaohe
-  type: ss
-  server: 216.106.176.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 27 (家宽) - xiaohe
-  type: ss
-  server: 216.106.178.235
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 28 (家宽) - xiaohe
-  type: ss
-  server: 87.82.61.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 29 (家宽) - xiaohe
-  type: ss
-  server: 139.64.165.174
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 30 (家宽) - xiaohe
-  type: vmess
-  server: 139.64.165.128
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇺🇸 美国 (United States) 31 (家宽) - xiaohe
-  type: ss
-  server: 216.106.176.123
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 32 (家宽) - xiaohe
+- name: 🇺🇸 美国 (United States) 52 (家宽) - xiaohe
   type: ss
   server: 38.114.121.145
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国 (United States) 33 (家宽) - xiaohe
+- name: 🇺🇸 美国 (United States) 53 (家宽) - xiaohe
   type: ss
-  server: 38.114.121.5
+  server: 139.64.165.174
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 34 (家宽) - xiaohe
+- name: 🇺🇸 美国 (United States) 54 (家宽) - xiaohe
   type: ss
-  server: 87.82.61.72
+  server: 140.150.199.26
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国 (United States) 35 (家宽) - xiaohe
-  type: ss
-  server: 38.99.82.25
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 36 (家宽) - xiaohe
-  type: ss
-  server: 38.86.135.96
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 37 (家宽) - xiaohe
-  type: ss
-  server: 38.64.138.146
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 38 (家宽) - xiaohe
-  type: ss
-  server: 139.64.165.6
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇬🇧 英国 (United Kingdom) 39 (家宽) - xiaohe
-  type: ss
-  server: 172.99.190.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇹 LT 40 (家宽) - xiaohe
-  type: vless
-  server: 45.15.179.54
-  port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+- name: 🇺🇸 美国 (United States) 55 (家宽) - xiaohe
+  type: vmess
+  server: 38.64.138.84
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇹🇭 TH 41 (家宽) - xiaohe
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 56 (家宽) - xiaohe
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -330,72 +465,151 @@ proxies:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇺🇸 美国 (United States) 42 (家宽) - xiaohe
+- name: 🇺🇸 美国 (United States) 57 (家宽) - xiaohe
   type: ss
-  server: 66.163.123.121
+  server: 38.99.82.131
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇳🇱 荷兰 (Netherlands) 43 (家宽) - xiaohe
-  type: vless
-  server: 79.182.70.232
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: 🇺🇸 美国 (United States) 58 (家宽) - xiaohe
+  type: vmess
+  server: 216.106.183.18
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇺🇸 美国 (United States) 44 (家宽) - xiaohe
+  servername: None
+- name: 🇺🇸 美国 (United States) 59 (家宽) - xiaohe
   type: ss
-  server: 38.121.43.48
+  server: 109.104.152.96
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国 (United States) 45 (家宽) - xiaohe
+- name: 🇬🇧 英国 (United Kingdom) 60 (家宽) - xiaohe
+  type: vmess
+  server: 87.82.61.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.82.61.17
+- name: 🇬🇧 英国 (United Kingdom) 61 (家宽) - xiaohe
+  type: ss
+  server: 172.99.190.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 62 (家宽) - xiaohe
+  type: ss
+  server: 216.106.178.235
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇩🇪 德国 (Germany) 63 (家宽) - xiaohe
+  type: ss
+  server: 193.108.118.102
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 64 (家宽) - xiaohe
+  type: ss
+  server: 139.64.165.238
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 65 (家宽) - xiaohe
+  type: ss
+  server: 38.114.121.171
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 66 (家宽) - xiaohe
+  type: ss
+  server: 216.106.178.219
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 67 (家宽) - xiaohe
   type: ss
   server: 142.214.215.218
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国 (United States) 46 (家宽) - xiaohe
-  type: ss
-  server: 38.64.138.6
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇩🇪 德国 (Germany) 47 (家宽) - xiaohe
-  type: vless
-  server: 216.106.187.170
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 🇬🇧 英国 (United Kingdom) 68 (家宽) - xiaohe
+  type: vmess
+  server: 87.82.61.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: kuruish.org
-- name: 🇺🇸 美国 (United States) 48 (家宽) - xiaohe
+  servername: None
+- name: 🇺🇸 美国 (United States) 69 (家宽) - xiaohe
   type: ss
-  server: 216.106.176.109
+  server: 216.106.178.234
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸 美国 (United States) 49 (家宽) - xiaohe
+- name: 🇺🇸 美国 (United States) 70 (家宽) - xiaohe
+  type: vmess
+  server: 38.64.138.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇺🇸 美国 (United States) 71 (家宽) - xiaohe
   type: ss
-  server: 38.110.1.250
+  server: 216.152.149.172
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇬🇧 英国 (United Kingdom) 50 (家宽) - xiaohe
+- name: 🇺🇸 美国 (United States) 72 (家宽) - xiaohe
   type: ss
-  server: 87.82.61.27
+  server: 38.107.226.11
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 73 (家宽) - xiaohe
+  type: ss
+  server: 23.175.145.172
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 美国 (United States) 74 (家宽) - xiaohe
+  type: ss
+  server: 216.152.149.173
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇻🇳 VN 75 (家宽) - xiaohe
+  type: ss
+  server: 171.244.3.2
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -406,109 +620,159 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇧🇩 BD 02 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
-  - 🇫🇷 法国 (France) 04 (家宽) - xiaohe
+  - 🇧🇩 BD 04 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 06 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 07 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 08 (家宽) - xiaohe
+  - 🇧🇩 BD 06 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 07 (家宽) - xiaohe
+  - 🇹🇭 TH 08 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 09 (家宽) - xiaohe
-  - 🇧🇩 BD 10 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 10 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 11 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 12 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 13 (家宽) - xiaohe
-  - 🇹🇭 TH 14 (家宽) - xiaohe
-  - 🇹🇭 TH 15 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 13 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 14 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 15 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 16 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 17 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 17 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 18 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 19 (家宽) - xiaohe
-  - 🇻🇳 VN 20 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 20 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 21 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 22 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 22 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 23 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 24 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 25 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 26 (家宽) - xiaohe
+  - 🇫🇷 法国 (France) 25 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 26 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 27 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 28 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 29 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 30 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 31 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 32 (家宽) - xiaohe
+  - 🇫🇷 法国 (France) 32 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 33 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 34 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 35 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 36 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 37 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 38 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 39 (家宽) - xiaohe
-  - 🇱🇹 LT 40 (家宽) - xiaohe
-  - 🇹🇭 TH 41 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 42 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 43 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 39 (家宽) - xiaohe
+  - 🇻🇳 VN 40 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 41 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 42 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 43 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 44 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 45 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 46 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 47 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 48 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 45 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 46 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 47 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 48 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 49 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 50 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 50 (家宽) - xiaohe
+  - 🇹🇭 TH 51 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 52 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 53 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 54 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 55 (家宽) - xiaohe
+  - 🇹🇭 TH 56 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 57 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 58 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 59 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 60 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 61 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 62 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 63 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 64 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 65 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 66 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 67 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 68 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 69 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 70 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 71 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 72 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 73 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 74 (家宽) - xiaohe
+  - 🇻🇳 VN 75 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
-  - 🇧🇩 BD 02 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 02 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 03 (家宽) - xiaohe
-  - 🇫🇷 法国 (France) 04 (家宽) - xiaohe
+  - 🇧🇩 BD 04 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 05 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 06 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 07 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 08 (家宽) - xiaohe
+  - 🇧🇩 BD 06 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 07 (家宽) - xiaohe
+  - 🇹🇭 TH 08 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 09 (家宽) - xiaohe
-  - 🇧🇩 BD 10 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 10 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 11 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 12 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 13 (家宽) - xiaohe
-  - 🇹🇭 TH 14 (家宽) - xiaohe
-  - 🇹🇭 TH 15 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 13 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 14 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 15 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 16 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 17 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 17 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 18 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 19 (家宽) - xiaohe
-  - 🇻🇳 VN 20 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 20 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 21 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 22 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 22 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 23 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 24 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 25 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 26 (家宽) - xiaohe
+  - 🇫🇷 法国 (France) 25 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 26 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 27 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 28 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 29 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 30 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 31 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 32 (家宽) - xiaohe
+  - 🇫🇷 法国 (France) 32 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 33 (家宽) - xiaohe
   - 🇬🇧 英国 (United Kingdom) 34 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 35 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 36 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 37 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 38 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 39 (家宽) - xiaohe
-  - 🇱🇹 LT 40 (家宽) - xiaohe
-  - 🇹🇭 TH 41 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 42 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 43 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 39 (家宽) - xiaohe
+  - 🇻🇳 VN 40 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 41 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 42 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 43 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 44 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 45 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 46 (家宽) - xiaohe
-  - 🇩🇪 德国 (Germany) 47 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 48 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 45 (家宽) - xiaohe
+  - 🇳🇱 荷兰 (Netherlands) 46 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 47 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 48 (家宽) - xiaohe
   - 🇺🇸 美国 (United States) 49 (家宽) - xiaohe
-  - 🇬🇧 英国 (United Kingdom) 50 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 50 (家宽) - xiaohe
+  - 🇹🇭 TH 51 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 52 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 53 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 54 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 55 (家宽) - xiaohe
+  - 🇹🇭 TH 56 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 57 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 58 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 59 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 60 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 61 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 62 (家宽) - xiaohe
+  - 🇩🇪 德国 (Germany) 63 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 64 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 65 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 66 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 67 (家宽) - xiaohe
+  - 🇬🇧 英国 (United Kingdom) 68 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 69 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 70 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 71 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 72 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 73 (家宽) - xiaohe
+  - 🇺🇸 美国 (United States) 74 (家宽) - xiaohe
+  - 🇻🇳 VN 75 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
