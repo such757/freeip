@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇭 TH 02 (家宽) - xiaohe
   type: vless
   server: aisplay.ais.co.th

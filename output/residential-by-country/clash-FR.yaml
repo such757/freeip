@@ -13,6 +13,17 @@ proxies:
   udp: true
 - name: 🇫🇷 法国 (France) 02 (家宽) - xiaohe
   type: vmess
+  server: 23.162.152.28
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 03 (家宽) - xiaohe
+  type: vmess
   server: 167.17.64.193
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -29,6 +40,7 @@ proxy-groups:
   - AUTO
   - 🇫🇷 法国 (France) 01 (家宽) - xiaohe
   - 🇫🇷 法国 (France) 02 (家宽) - xiaohe
+  - 🇫🇷 法国 (France) 03 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -36,5 +48,6 @@ proxy-groups:
   proxies:
   - 🇫🇷 法国 (France) 01 (家宽) - xiaohe
   - 🇫🇷 法国 (France) 02 (家宽) - xiaohe
+  - 🇫🇷 法国 (France) 03 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
