@@ -6,16 +6,22 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 02 (家宽) - xiaohe"
+        "🇭🇷 HR 01 - xiaohe",
+        "🇭🇷 HR 02 - xiaohe",
+        "🇭🇷 HR 03 - xiaohe",
+        "🇭🇷 HR 04 - xiaohe",
+        "🇭🇷 HR 05 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇩🇪 德国 (Germany) 01 (家宽) - xiaohe",
-        "🇩🇪 德国 (Germany) 02 (家宽) - xiaohe"
+        "🇭🇷 HR 01 - xiaohe",
+        "🇭🇷 HR 02 - xiaohe",
+        "🇭🇷 HR 03 - xiaohe",
+        "🇭🇷 HR 04 - xiaohe",
+        "🇭🇷 HR 05 - xiaohe"
       ],
       "url": "https://www.google.com/generate_204"
     },
