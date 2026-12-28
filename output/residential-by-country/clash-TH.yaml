@@ -28,30 +28,6 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇹🇭 TH 03 (家宽) - xiaohe
-  type: vmess
-  server: 82.110.49.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.49.6
-- name: 🇹🇭 TH 04 (家宽) - xiaohe
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 05 (家宽) - xiaohe
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -64,6 +40,17 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 TH 04 (家宽) - xiaohe
+  type: vmess
+  server: 82.110.49.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,7 +60,6 @@ proxy-groups:
   - 🇹🇭 TH 02 (家宽) - xiaohe
   - 🇹🇭 TH 03 (家宽) - xiaohe
   - 🇹🇭 TH 04 (家宽) - xiaohe
-  - 🇹🇭 TH 05 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -83,6 +69,5 @@ proxy-groups:
   - 🇹🇭 TH 02 (家宽) - xiaohe
   - 🇹🇭 TH 03 (家宽) - xiaohe
   - 🇹🇭 TH 04 (家宽) - xiaohe
-  - 🇹🇭 TH 05 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
