@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.215.15
+  servername: ''
 - name: 🇧🇩 BD 02 (家宽) - xiaohe
   type: vmess
   server: 155.117.215.8
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
