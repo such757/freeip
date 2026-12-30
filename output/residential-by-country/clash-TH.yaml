@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 (家宽) - xiaohe
-  type: vmess
-  server: 82.110.49.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 02 (家宽) - xiaohe
   type: vless
   server: 119.59.98.52
   port: 443
@@ -27,20 +16,7 @@ proxies:
     public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇹🇭 TH 03 (家宽) - xiaohe
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 04 (家宽) - xiaohe
+- name: 🇹🇭 TH 02 (家宽) - xiaohe
   type: vmess
   server: 82.110.49.6
   port: 11371
@@ -51,6 +27,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇹🇭 TH 03 (家宽) - xiaohe
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -59,7 +46,6 @@ proxy-groups:
   - 🇹🇭 TH 01 (家宽) - xiaohe
   - 🇹🇭 TH 02 (家宽) - xiaohe
   - 🇹🇭 TH 03 (家宽) - xiaohe
-  - 🇹🇭 TH 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -68,6 +54,5 @@ proxy-groups:
   - 🇹🇭 TH 01 (家宽) - xiaohe
   - 🇹🇭 TH 02 (家宽) - xiaohe
   - 🇹🇭 TH 03 (家宽) - xiaohe
-  - 🇹🇭 TH 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
