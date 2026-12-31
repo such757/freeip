@@ -18,7 +18,7 @@ proxies:
   client-fingerprint: chrome
 - name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
   type: ss
-  server: a-3f5364904830.cuivert.ir
+  server: 130.78.27.172
   port: 443
   cipher: chacha20-ietf-poly1305
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
