@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
-  type: ss
-  server: a-3f5364904830.cuivert.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  udp: true
-- name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
   type: vless
   server: 79.182.70.232
   port: 443
@@ -23,14 +16,14 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
+- name: 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
   type: ss
   server: a-3f5364904830.cuivert.ir
   port: 443
   cipher: chacha20-ietf-poly1305
   password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
   udp: true
-- name: 🇳🇱 荷兰 (Netherlands) 04 (家宽) - xiaohe
+- name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
   type: ss
   server: a-3f5364904830.cuivert.ir
   port: 443
@@ -45,7 +38,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,6 +46,5 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 01 (家宽) - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 02 (家宽) - xiaohe
   - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - xiaohe
-  - 🇳🇱 荷兰 (Netherlands) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
