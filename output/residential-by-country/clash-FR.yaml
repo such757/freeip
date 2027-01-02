@@ -5,20 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 (家宽) - xiaohe
-  type: vless
-  server: 185.126.66.96
-  port: 24450
-  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 84-38-184-32.sslip.io
-  network: ws
-  ws-opts:
-    path: /region-2
-    headers:
-      Host: 84-38-184-32.sslip.io
-- name: 🇫🇷 法国 (France) 02 (家宽) - xiaohe
   type: vmess
   server: 23.162.152.28
   port: 1270
@@ -29,7 +15,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇷 法国 (France) 02 (家宽) - xiaohe
+  type: ss
+  server: 167.17.64.3
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇷 法国 (France) 03 (家宽) - xiaohe
+  type: ss
+  server: 167.17.64.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 04 (家宽) - xiaohe
   type: vmess
   server: 167.17.64.193
   port: 1270
@@ -40,32 +40,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 04 (家宽) - xiaohe
-  type: vless
-  server: binder.kedrnet-02.ru
-  port: 443
-  uuid: ddf5c7b1-5730-4f9c-996b-e63fcf0a6276
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: mdZMAQMBb5zGUIu6i68FpdUJAPoa7QBnNXPy0-RhGEc
-  servername: binder.kedrnet-02.ru
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 05 (家宽) - xiaohe
-  type: ss
-  server: 167.17.64.3
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 06 (家宽) - xiaohe
-  type: ss
-  server: 167.17.64.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,8 +49,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 (家宽) - xiaohe
   - 🇫🇷 法国 (France) 03 (家宽) - xiaohe
   - 🇫🇷 法国 (France) 04 (家宽) - xiaohe
-  - 🇫🇷 法国 (France) 05 (家宽) - xiaohe
-  - 🇫🇷 法国 (France) 06 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -86,7 +58,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 02 (家宽) - xiaohe
   - 🇫🇷 法国 (France) 03 (家宽) - xiaohe
   - 🇫🇷 法国 (France) 04 (家宽) - xiaohe
-  - 🇫🇷 法国 (France) 05 (家宽) - xiaohe
-  - 🇫🇷 法国 (France) 06 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
